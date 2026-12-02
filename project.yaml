@@ -1,0 +1,45 @@
+# ==============================================================================
+# Project Metadata & Semantic Identity (project.yaml)
+# 自动由 gproject 本地扫描建档生成；请按需补充 why 与 relations。
+# ==============================================================================
+
+schema_version: 1
+id: "x-split-reader"
+name: "X Split Reader"
+summary: "把 X / Twitter 桌面网页变成沉浸式 Master–Detail 分栏阅读器。"
+why: ""
+
+status: active
+type: repository
+maturity: experimental
+
+scope:
+  type: repository
+  ref: null
+
+repo:
+  provider: github
+  owner: epodak
+  name: "x-split-reader"
+  default_branch: "main"
+
+workspace:
+  preferred_name: "x-split-reader"
+  locations:
+    windows:
+      - "D:/_AI/10_DOING/x-split-reader"
+
+relations:
+  belongs_to: []
+  related: []
+
+capabilities:
+  stack:
+    - nodejs
+  tags:
+    - "doing"
+
+agent:
+  docs_portal: "README.md"
+  sync_to_catalog: true
+  generated_by: "gproject-local-bootstrap"
